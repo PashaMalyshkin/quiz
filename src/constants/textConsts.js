@@ -1,0 +1,17 @@
+export const TEXT = {
+  quizTitle: "Міні-квіз",
+  questionLabel: "Питання",
+  of: "з",
+  nextButton: "Далі",
+  emailFormTitle: "Введіть вашу електронну пошту",
+  emailPlaceholder: "your@email.com",
+  emailError: "Введіть коректну електронну адресу",
+  submitButton: "Підтвердити",
+  resultsTitle: "Ваші результати",
+  yourEmail: "Ваш email:",
+  yourAnswers: "Ваші відповіді:",
+  correct: "Правильно",
+  incorrect: "Неправильно",
+  restartButton: "Почати знову",
+  score: "Ваш рахунок:",
+};
